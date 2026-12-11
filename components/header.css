@@ -9,4 +9,7 @@
     box-shadow: 2px 3px 20px black, 0 0 60px var(--color-complementary) inset;
     color: var(--color-text);
     background-color: var(--color-background);
+    margin-top: 10vh;
+    margin-left: 20vh;
+    margin-right: 20vh;
 }

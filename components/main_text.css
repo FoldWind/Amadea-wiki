@@ -3,7 +3,7 @@
     font-family: 'lobster', cursive;
     margin-left: auto;
     margin-right: auto;
-    width: 85%;
+    width: 60%;
     height: var(--main-text-height);
     padding: 0px 30px 15px 30px;
     border: 1px solid white;
@@ -11,7 +11,7 @@
     text-align: justify;
     line-height: 150%;
     font-size: var(--font-size-main-text);
-    overflow-y: scroll;
+    overflow-y: auto;
     box-shadow: 2px 3px 20px black, 0 0 60px var(--color-complementary) inset;
     color: var(--color-text);
     background-color: var(--color-background);

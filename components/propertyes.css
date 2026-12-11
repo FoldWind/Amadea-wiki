@@ -44,25 +44,25 @@
 {
     syntax: '<length>';
     inherits: false;
-    initial-value: calc(1.5vh + 1.5vw);
+    initial-value: calc(1vh + 1vw);
 }
 @property --font-size-navigation
 {
     syntax: '<length>';
     inherits: false;
-    initial-value: calc(1.35vh + 1.35vw);
+    initial-value: calc(1vh + 1vw);
 }
 @property --font-size-main-text
 {
     syntax: '<length>';
     inherits: false;
-    initial-value: calc(1.25vh + 1.25vw);
+    initial-value: calc(0.75vh + 0.75vw);
 }
 @property --font-size-main-text-header
 {
     syntax: '<length>';
     inherits: false;
-    initial-value: calc(1.5vh + 1.5vw);
+    initial-value: calc(1vh + 1vw);
 }
 @property --main-text-height
 {
