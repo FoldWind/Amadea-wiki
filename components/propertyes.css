@@ -68,5 +68,5 @@
 {
     syntax: '<length>';
     inherits: false;
-    initial-value: calc(22.5vh + 22.5vw);
+    initial-value: calc(20vh + 20vw);
 }

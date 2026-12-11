@@ -1,9 +1,11 @@
 html
 {
     height: 100%;
+    margin: 0;
 }
 body
 {
+    margin: 0;
     max-height: 100%;
     background: repeating-linear-gradient(-45deg, transparent, transparent 1em, color-mix(in srgb, var(--color-complementary-1) 40%, transparent) 0, color-mix(in srgb, var(--color-complementary-1) 10%, transparent) 2em, transparent 0, transparent 1em, color-mix(in srgb, var(--color-complementary-1) 30%, transparent) 0, color-mix(in srgb, var(--color-complementary-1) 20%, transparent) 4em, transparent 0, transparent 1em, color-mix(in srgb, var(--color-complementary-2) 60%, transparent) 0, color-mix(in srgb, var(--color-complementary-2) 20%, transparent) 2em), repeating-linear-gradient(45deg, transparent, transparent 1em, color-mix(in srgb, var(--color-complementary-1) 40%, transparent) 0, color-mix(in srgb, var(--color-complementary-1) 10%, transparent) 2em, transparent 0, transparent 1em, color-mix(in srgb, var(--color-complementary-1) 30%, transparent) 0, color-mix(in srgb, var(--color-complementary-1) 20%, transparent) 4em, transparent 0, transparent 1em, color-mix(in srgb, var(--color-complementary-2) 40%, transparent) 0, color-mix(in srgb, var(--color-complementary-2) 10%, transparent) 2em), var(--color-background);
     background-blend-mode: multiply;
