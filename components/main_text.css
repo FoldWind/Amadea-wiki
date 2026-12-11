@@ -1,0 +1,23 @@
+.main_text
+{
+    font-family: 'lobster', cursive;
+    margin-left: auto;
+    margin-right: auto;
+    width: 85%;
+    height: var(--main-text-height);
+    padding: 0px 30px 15px 30px;
+    border: 1px solid white;
+    border-radius: 30px 15px 40px 5px;
+    text-align: justify;
+    line-height: 150%;
+    font-size: var(--font-size-main-text);
+    overflow-y: scroll;
+    box-shadow: 2px 3px 20px black, 0 0 60px var(--color-complementary) inset;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+.main_text_header
+{
+    font-size: var(--font-size-main-text-header);
+    text-align: center;
+}

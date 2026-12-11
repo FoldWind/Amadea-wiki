@@ -1,0 +1,12 @@
+.header
+{
+    font-family: 'lobster', cursive;
+    height: auto;
+    text-align: center;
+    font-size: var(--font-size-header);
+    border: 1px solid white;
+    border-radius: 50px 50px 50px 50px;
+    box-shadow: 2px 3px 20px black, 0 0 60px var(--color-complementary) inset;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}

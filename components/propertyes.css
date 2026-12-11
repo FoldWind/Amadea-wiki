@@ -1,0 +1,72 @@
+@property --color-text
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: black;
+}
+@property --color-background
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: white;
+}
+@property --color-complementary
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: cyan;
+}
+@property --color-complementary-1
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: rgb(127 215 245);
+}
+@property --color-complementary-2
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: rgb(192 235 250);
+}
+@property --color-select-navigation-item
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: rgb(100 200 230);
+}
+@property --color-navigation-item-selected
+{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: rgb(0 140 190);
+}
+@property --font-size-header
+{
+    syntax: '<length>';
+    inherits: false;
+    initial-value: calc(1.5vh + 1.5vw);
+}
+@property --font-size-navigation
+{
+    syntax: '<length>';
+    inherits: false;
+    initial-value: calc(1.35vh + 1.35vw);
+}
+@property --font-size-main-text
+{
+    syntax: '<length>';
+    inherits: false;
+    initial-value: calc(1.25vh + 1.25vw);
+}
+@property --font-size-main-text-header
+{
+    syntax: '<length>';
+    inherits: false;
+    initial-value: calc(1.5vh + 1.5vw);
+}
+@property --main-text-height
+{
+    syntax: '<length>';
+    inherits: false;
+    initial-value: calc(22.5vh + 22.5vw);
+}

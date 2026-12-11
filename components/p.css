@@ -1,0 +1,6 @@
+p
+{
+    --padding-top-bottom: 1.25em;
+    margin-top: var(--padding-top-bottom);
+    margin-bottom: var(--padding-top-bottom);
+}
