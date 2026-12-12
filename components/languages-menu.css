@@ -1,0 +1,25 @@
+.languages-menu
+{
+    font-family: 'lobster', cursive;
+    right: 0;
+    position: absolute;
+    width: 15vw;
+    height: 5vh;
+    box-shadow: 2px 3px 20px black, 0 0 60px var(--color-complementary) inset;
+    color: var(--color-text);
+    background-color: var(--color-background);
+    font-size: var(--font-size-main-text);
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 0px 0px 0px 15px;
+    text-align: justify;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.languages-menu ul 
+{
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}

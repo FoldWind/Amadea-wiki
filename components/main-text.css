@@ -1,4 +1,4 @@
-.main_text
+.main-text
 {
     font-family: 'lobster', cursive;
     margin-left: auto;
@@ -16,7 +16,7 @@
     color: var(--color-text);
     background-color: var(--color-background);
 }
-.main_text_header
+.main-text-header
 {
     font-size: var(--font-size-main-text-header);
     text-align: center;
